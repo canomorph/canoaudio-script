@@ -5,7 +5,7 @@
 CanoAudio provides a compact, draggable control panel with audio presets, multilingual interface options, and light, dark, or automatic themes.
 
 ## Screenshots
-<img width="363" height="762" alt="Ekran görüntüsü 2026-11-29 162442" src="https://github.com/user-attachments/assets/1c331e4b-917e-4d93-b79b-906d1a321f6b" />
+<img width="444" height="766" alt="Ekran görüntüsü 2026-11-29 162707" src="https://github.com/user-attachments/assets/90d48c11-3f24-49eb-b1c3-4ed821d2b6f9" />
 <img width="365" height="765" alt="Ekran görüntüsü 2026-11-29 161116" src="https://github.com/user-attachments/assets/0424b429-d57f-4f8a-99ca-4391e662b4ad" />
 
 ## Features
