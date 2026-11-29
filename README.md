@@ -6,7 +6,7 @@ CanoAudio provides a compact, draggable control panel with audio presets, multil
 
 ## Screenshots
 <img width="444" height="766" alt="Ekran görüntüsü 2026-11-29 162707" src="https://github.com/user-attachments/assets/90d48c11-3f24-49eb-b1c3-4ed821d2b6f9" />
-<img width="365" height="765" alt="Ekran görüntüsü 2026-11-29 161116" src="https://github.com/user-attachments/assets/0424b429-d57f-4f8a-99ca-4391e662b4ad" />
+<img width="446" height="768" alt="Ekran görüntüsü 2026-11-29 162747" src="https://github.com/user-attachments/assets/3c60bc74-f928-4591-b5e9-78290f67c668" />
 
 ## Features
 
