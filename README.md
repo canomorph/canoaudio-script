@@ -4,6 +4,11 @@
 
 CanoAudio provides a compact, draggable control panel with audio presets, multilingual interface options, and light, dark, or automatic themes.
 
+| Download | Suggested userscript manager |
+| --- | --- |
+| GreasyFork | [Download directly for extension](https://greasyfork.org/tr/scripts/608086-canoaudio-universal-equalizer-script) |
+| Release | [Download]([https://chromewebstore.google.com/](https://github.com/canomorph/canoaudio-script/releases)) |
+
 ## Screenshots
 <img width="300" alt="Ekran görüntüsü 2026-11-29 162707" src="https://github.com/user-attachments/assets/90d48c11-3f24-49eb-b1c3-4ed821d2b6f9" />
 <img width="300" alt="Ekran görüntüsü 2026-11-29 162747" src="https://github.com/user-attachments/assets/3c60bc74-f928-4591-b5e9-78290f67c668" />
